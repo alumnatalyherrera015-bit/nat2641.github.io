@@ -1,0 +1,139 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Roboto&display=swap');
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Roboto', sans-serif;
+    background: url('fondoprensa.jpg') no-repeat center center fixed;
+    background-size: cover;
+    color: #1c1c1c;
+}
+
+/* Overlay semitransparente para resaltar contenido */
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    background: rgba(255, 255, 255, 0.75);
+    backdrop-filter: blur(6px);
+    z-index: -1;
+}
+
+/* Título principal estilo prensa moderna */
+h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 3rem;
+    color: #003366; /* azul periódico */
+    text-align: center;
+    text-transform: uppercase;
+    margin: 40px 0 20px;
+    letter-spacing: 2px;
+    border-bottom: 3px solid #FFD700; /* línea dorada */
+    padding-bottom: 10px;
+}
+
+/* Contenedor de artículos tipo prensa */
+.container {
+    background: rgba(240, 240, 240, 0.9);
+    border-radius: 15px;
+    padding: 35px;
+    margin: 40px auto;
+    max-width: 1000px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.container:hover {
+    transform: translateY(-5px) scale(1.01);
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.4);
+}
+
+/* Subtítulos prensa */
+h2 {
+    font-size: 1.8rem;
+    color: #00509e; /* azul intenso */
+    margin: 25px 0 15px;
+    border-bottom: 2px solid #ffa500; /* línea naranja dorada */
+    padding-bottom: 5px;
+}
+
+h3, h4 {
+    color: #b22222; /* rojo periódico */
+    margin-top: 20px;
+    font-weight: 600;
+}
+
+/* Texto y listas */
+p, li {
+    font-size: 1.05rem;
+    line-height: 1.7;
+    color: #333333;
+    text-align: justify;
+}
+
+ul {
+    padding-left: 25px;
+}
+
+ul li::before {
+    content: '📰';
+    margin-right: 8px;
+    color: #003366;
+}
+
+/* Imágenes estilo prensa */
+img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+    margin: 25px auto;
+    display: block;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35);
+}
+
+/* Tablas estilo periódico moderno */
+table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 25px;
+}
+
+td {
+    vertical-align: top;
+}
+
+/* Botones profesionales */
+a {
+    text-decoration: none;
+    display: inline-block;
+    margin-top: 15px;
+    padding: 12px 28px;
+    background: linear-gradient(90deg, #003366, #00509e);
+    color: #fff;
+    font-weight: 600;
+    border-radius: 25px;
+    box-shadow: 0 6px 15px rgba(0, 80, 158, 0.4);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+a:hover {
+    transform: scale(1.1);
+    box-shadow: 0 12px 25px rgba(0, 80, 158, 0.6);
+}
+
+/* Footer estilo prensa */
+.footer {
+    text-align: center;
+    margin-top: 60px;
+    font-size: 1.3em;
+    color: #003366;
+    font-weight: 700;
+    border-top: 2px solid #ffa500;
+    padding-top: 15px;
+}
